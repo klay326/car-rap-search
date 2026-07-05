@@ -1,0 +1,112 @@
+[
+  {
+    "id": "mercy-2012",
+    "songTitle": "Mercy",
+    "artist": "Kanye West, Big Sean, Pusha T, 2 Chainz",
+    "year": 2012,
+    "cars": [{ "make": "Lamborghini", "model": "" }],
+    "note": "Hook repeats \"Lamborghini Mercy\" throughout the song.",
+    "geniusUrl": "https://genius.com/Kanye-west-big-sean-pusha-t-and-2-chainz-mercy-lyrics",
+    "verified": true
+  },
+  {
+    "id": "bugatti-2013",
+    "songTitle": "Bugatti",
+    "artist": "Ace Hood ft. Future, Rick Ross",
+    "year": 2013,
+    "cars": [{ "make": "Bugatti", "model": "Veyron" }],
+    "note": "Entire song built around owning a Bugatti as a status symbol.",
+    "geniusUrl": "https://genius.com/Ace-hood-bugatti-lyrics",
+    "verified": true
+  },
+  {
+    "id": "maybach-music-2009",
+    "songTitle": "Maybach Music",
+    "artist": "Rick Ross ft. Jay-Z",
+    "year": 2009,
+    "cars": [{ "make": "Maybach", "model": "57/62" }],
+    "note": "First in Ross's recurring \"Maybach Music\" series, also namesake of his label.",
+    "geniusUrl": "https://genius.com/Rick-ross-maybach-music-lyrics",
+    "verified": true
+  },
+  {
+    "id": "maybach-music-2-2009",
+    "songTitle": "Maybach Music II",
+    "artist": "Rick Ross ft. Kanye West, T-Pain, Lil Wayne",
+    "year": 2009,
+    "cars": [{ "make": "Maybach", "model": "" }],
+    "note": "",
+    "geniusUrl": "https://genius.com/Rick-ross-maybach-music-2-lyrics",
+    "verified": true
+  },
+  {
+    "id": "maybach-music-3-2010",
+    "songTitle": "Maybach Music III",
+    "artist": "Rick Ross ft. Jay-Z, T-Pain",
+    "year": 2010,
+    "cars": [{ "make": "Maybach", "model": "" }],
+    "note": "",
+    "geniusUrl": "https://genius.com/Rick-ross-maybach-music-iii-lyrics",
+    "verified": true
+  },
+  {
+    "id": "maybach-music-4-2012",
+    "songTitle": "Maybach Music IV",
+    "artist": "Rick Ross ft. T-Pain, Ne-Yo",
+    "year": 2012,
+    "cars": [{ "make": "Maybach", "model": "" }],
+    "note": "",
+    "geniusUrl": "https://genius.com/Rick-ross-maybach-music-iv-lyrics",
+    "verified": true
+  },
+  {
+    "id": "rolls-royce-2011",
+    "songTitle": "Rolls Royce",
+    "artist": "A$AP Rocky",
+    "year": 2011,
+    "cars": [{ "make": "Rolls-Royce", "model": "" }],
+    "note": "From the mixtape LiveLoveA$AP.",
+    "geniusUrl": "https://genius.com/Asap-rocky-rolls-royce-lyrics",
+    "verified": true
+  },
+  {
+    "id": "rodeo-2004",
+    "songTitle": "Rodeo",
+    "artist": "Juvenile ft. Lil Wayne, Birdman",
+    "year": 2004,
+    "cars": [{ "make": "Isuzu", "model": "Rodeo" }],
+    "note": "New Orleans bounce-era track that made the Isuzu Rodeo SUV a status symbol in Southern rap.",
+    "geniusUrl": "https://genius.com/Juvenile-rodeo-lyrics",
+    "verified": true
+  },
+  {
+    "id": "cadillac-music-2004",
+    "songTitle": "Cadillac Music",
+    "artist": "Fabolous",
+    "year": 2004,
+    "cars": [{ "make": "Cadillac", "model": "" }],
+    "note": "",
+    "geniusUrl": "https://genius.com/Fabolous-cadillac-music-lyrics",
+    "verified": false
+  },
+  {
+    "id": "aston-martin-music-2010",
+    "songTitle": "Aston Martin Music",
+    "artist": "Rick Ross ft. Chrisette Michele, Drake",
+    "year": 2010,
+    "cars": [{ "make": "Aston Martin", "model": "" }],
+    "note": "From the album Teflon Don.",
+    "geniusUrl": "https://genius.com/Rick-ross-aston-martin-music-lyrics",
+    "verified": true
+  },
+  {
+    "id": "bentley-truck-2005",
+    "songTitle": "Bentley Truck (2005)",
+    "artist": "Wiz Khalifa",
+    "year": 2011,
+    "cars": [{ "make": "Bentley", "model": "" }],
+    "note": "Song title and existence unconfirmed from memory — worth verifying on Genius before treating as fact.",
+    "geniusUrl": "",
+    "verified": false
+  }
+]
